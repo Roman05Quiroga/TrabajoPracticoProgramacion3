@@ -1,0 +1,62 @@
+.cartera-container{
+    max-width:1200px;
+    margin:40px auto;
+}
+
+.cartera-container h1{
+    margin-bottom:30px;
+}
+
+.cartera-grid{
+    display:grid;
+
+    grid-template-columns:
+        repeat(auto-fill,minmax(250px,1fr));
+
+    gap:25px;
+}
+
+.cripto-card{
+    background:#111827;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    transition:0.3s;
+
+    cursor:pointer;
+}
+
+.cripto-card:hover{
+    transform:translateY(-5px);
+
+    box-shadow:
+    0 10px 25px rgba(124,58,237,.3);
+}
+
+.cripto-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    margin-bottom:20px;
+}
+
+.cripto-header h2{
+    font-size:28px;
+}
+
+.cripto-info{
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+}
+
+.cripto-info span{
+    color:#94a3b8;
+}
+
+.cripto-info strong{
+    font-size:24px;
+}

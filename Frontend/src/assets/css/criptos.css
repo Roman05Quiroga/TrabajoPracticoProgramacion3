@@ -1,0 +1,96 @@
+.cripto-container{
+    max-width:1200px;
+    margin:40px auto;
+
+    display:grid;
+    grid-template-columns:350px 1fr;
+
+    gap:30px;
+}
+
+.operacion-card,
+.tabla-card{
+    background:#111827;
+
+    padding:25px;
+
+    border-radius:15px;
+}
+
+.operacion-card{
+    display:flex;
+    flex-direction:column;
+
+    gap:12px;
+}
+
+.operacion-card h2{
+    margin-bottom:10px;
+}
+
+.operacion-card label{
+    color:#cbd5e1;
+}
+
+.operacion-card input,
+.operacion-card select{
+    height:45px;
+
+    border:none;
+
+    border-radius:8px;
+
+    padding-left:12px;
+
+    font-size:15px;
+}
+
+.operacion-card button{
+    height:50px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#7c3aed;
+
+    color:white;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    margin-top:10px;
+
+    transition:0.3s;
+}
+
+.operacion-card button:hover{
+    background:#6d28d9;
+}
+
+.tabla-card h1{
+    margin-bottom:20px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th,
+td{
+    padding:15px;
+
+    text-align:left;
+
+    border-bottom:1px solid #374151;
+}
+
+th{
+    color:#cbd5e1;
+}
+
+tbody tr:hover{
+    background:#1f2937;
+}
